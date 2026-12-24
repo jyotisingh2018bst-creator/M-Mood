@@ -1,0 +1,6 @@
+{
+  "name": "M Mood",
+  "description": "Premium music streaming platform with Liquid Glass UI, moods, playlists, and player",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
